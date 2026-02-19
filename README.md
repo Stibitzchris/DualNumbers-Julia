@@ -40,23 +40,25 @@ D = a + bε, where ε² = 0.
 ## 🚀 How to Run
 
 ### 1) Install Pluto
+```julia
 using Pkg
 
 Pkg.add("Pluto")
+```
 
 ### 2) Start Pluto
-
+```julia
 using Pluto
 
 Pluto.run()
-
+```
 ### 3) Open the notebook
 In the Pluto web UI, open
 
 Dualnumbers.jl.
 
 ---
-## 🚀 What's Implemented
+## 📝 What's Implemented
 
 ### 1) Dual Number Type
 
@@ -116,7 +118,7 @@ function second_derivative(f, x::Number)
 end
 ```
 
-## Example Usage
+## 🏷️Example Usage
 ### Example 1: Test function f(x)
 ```Julia
 f(x) = sin(x) * exp(x) + x^3 + sqrt(x)
